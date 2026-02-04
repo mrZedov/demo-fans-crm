@@ -1,0 +1,12 @@
+{
+  "editor.formatOnSave": true,
+  "printWidth": 180,
+  "singleQuote": true,
+  "useTabs": false,
+  "tabWidth": 2,
+  "semi": true,
+  "bracketSpacing": false,
+  "arrowParens": "always",
+  "trailingComma": "es5",
+  "plugins": ["prettier-plugin-organize-imports"]
+}
